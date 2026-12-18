@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "release_date": "2026-10-23",
+  "version": "1.4.1",
+  "release_date": "2026-12-18",
   "download_url": "https://github.com/ivangarmir18/EchoScribe/releases/latest/download/EchoScribe_Setup.exe",
-  "notes": "EchoScribe v1.4.0: Nuevo motor Q&A interactivo con IA sobre la transcripción para Plan Ultra, soporte de descarga y transcripción universal de TikTok, y optimizaciones de seguridad.",
+  "notes": "EchoScribe v1.4.1: Corrección de estabilidad en el modo con IA (Gemini), recarga en caliente de yt-dlp, prioridad multi-GPU en la nube y arranque instantáneo.",
   "mandatory": false
 }
