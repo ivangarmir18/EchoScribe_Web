@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "release_date": "2026-12-18",
+  "version": "1.4.2",
+  "release_date": "2026-12-20",
   "download_url": "https://github.com/ivangarmir18/EchoScribe/releases/latest/download/EchoScribe_Setup.exe",
-  "notes": "EchoScribe v1.4.1: Corrección de estabilidad en el modo con IA (Gemini), recarga en caliente de yt-dlp, prioridad multi-GPU en la nube y arranque instantáneo.",
+  "notes": "EchoScribe v1.4.2: Motor yt-dlp actualizado a 2026.12.12 de serie y fallback automático anti-403 en YouTube para instalaciones limpias.",
   "mandatory": false
 }
