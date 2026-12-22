@@ -1,6 +1,6 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "min_base_version": "1.4.2",
   "zip_url": "https://echoscribe.es/hotpatch.zip",
-  "sha256": "f2edde88c2d5f9084575b83583253825003fa57fadebd47667c985f2cdca8bd8"
+  "sha256": "2c3f92b2574a38dac0a62bfd03e3bb72a210e5c434c72c8c39365d50b8d611e5"
 }
